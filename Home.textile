@@ -1,2 +1,8 @@
 Welcome to the BattleTurf wiki!
-1
+
+Goal:
+Goal due 2/27:
+-create a window and a prototype.
+-draw boxes
+-come up with a game structure (i.e. player class or game class, what properties they have? what function they have?)
+
