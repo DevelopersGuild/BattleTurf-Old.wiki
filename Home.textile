@@ -4,6 +4,8 @@ Goal:
 Goal due 3/6:
 -come up with a game structure and create the class. (box class)
 -Basic Game Mechanics like player's turn, box color, walls.
+-function : determine the box ID based the location of cursor.
+            i.e. currentbox = (mouseposition.y / 55) + 10 * (mouseposition.x / 55);
 
 Some VB code in the other wiki page. 
 
