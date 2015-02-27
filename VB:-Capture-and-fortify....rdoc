@@ -1,0 +1,19 @@
+    Sub capture_and_fortify_left()   //Note: There are 8 directions to be checked, not just left!!!!!!
+        Dim hold As Integer = previous_mouse_location
+
+        If previous_mouse_location - 15 >= 0 Then
+            If box(previous_mouse_location - 15).wall = False And box(previous_mouse_location - 15).owner <> action_order(playernum) And box(previous_mouse_location - 15).owner <> 5 And box(previous_mouse_location - 15).score < box(previous_mouse_location).score Then
+                previous_mouse_location -= 15
+                box(previous_mouse_location).owner = action_order(playernum)
+                Invalidate(rect(previous_mouse_location))
+                Update()
+            ElseIf box(previous_mouse_location - 15).wall = False And box(previous_mouse_location - 15).owner = action_order(playernum) Then
+                previous_mouse_location -= 15
+                box(previous_mouse_location).score += fortify_bonus
+                Invalidate(rect(previous_mouse_location))
+                Update()
+            End If
+        End If
+
+        previous_mouse_location = hold
+    End Sub
