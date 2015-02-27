@@ -1,0 +1,29 @@
+Private Sub Thegame_MouseUp(sender As Object, e As System.Windows.Forms.MouseEventArgs) Handles Me.MouseUp 
+
+        If isMouse_in_Thegame(e.X, e.Y) And box(mouse_location).wall = False And box(mouse_location).owner = 5 Then
+
+            box(previous_mouse_location).is_occupied_by(action_order(playernum))
+            box(previous_mouse_location).score_is_changed_to(playerscorebox(action_order(playernum), turn))
+
+            Invalidate(rect(previous_mouse_location))
+            Update()
+
+            capture_and_fortify()
+
+            calculation()
+
+
+            If playernum < action_order.Length - 1 Then
+                repaint_scoreboard(False)
+                playernum += 1
+            Else
+                next_round_order()
+                playernum = 0
+                repaint_scoreboard(True)
+                turn += 1
+            End If
+        End If
+
+        check_victory()
+
+    End Sub
