@@ -1,0 +1,11 @@
+private:
+intowner: int       //the owner of the box, 0 = player1, 1 = player2, 2 = player3, 3 = player4
+intwall: bool       //is the box a wall? false = not a wall, true = wall
+intscore: int       //the score of the box
+
+public:
+set_intowner(int) : void       //change the box owner to the int you pass.
+set_intscore(int) : void       //change the box score to the int you pass.
+    
+get_intowner(): int       //get the owner of that box
+get_intscore(): int       //get the score of that box
