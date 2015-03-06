@@ -1,11 +1,13 @@
 Welcome to the BattleTurf wiki!
 
 Goal:
-Goal due 3/6:
+Goal due 3/13:
 -come up with a game structure and create the class. (box class)
 -Basic Game Mechanics like player's turn, box color, walls.
 -function : determine the box ID based the location of cursor.
             i.e. currentbox = (mouseposition.y / 55) + 10 * (mouseposition.x / 55);
+
+-whatever.
 
 Some VB code in the other wiki page. 
 
