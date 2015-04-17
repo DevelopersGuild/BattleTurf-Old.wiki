@@ -1,7 +1,7 @@
 Welcome to the BattleTurf wiki!
 
 Goal:
-Goal due 4/17:
+Goal due 4/24:
 Graphics:
 -Graphics design draft
 -font suggestion?
