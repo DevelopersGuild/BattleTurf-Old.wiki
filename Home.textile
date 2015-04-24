@@ -1,16 +1,16 @@
 Welcome to the BattleTurf wiki!
 
 Goal:
-Goal due 4/24:
+Goal due 5/1:
 Graphics:
--Graphics design draft
--font suggestion?
--color and it data(red. blue. yellow?)
+-something to show next week
+-color
 -logo of the game
 
 Code:
--include the SMFL library into the github
 -make the menu
+-graphics
+-more game class
 
 
 
